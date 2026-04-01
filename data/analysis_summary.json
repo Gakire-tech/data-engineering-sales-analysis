@@ -1,0 +1,23 @@
+{
+  "total_sales": 40868.18,
+  "total_items_sold": 182,
+  "avg_transaction_value": 743.06,
+  "top_5_products": {
+    "total_price": {
+      "Laptop Pro 15": 27299.79,
+      "Monitor 27\"": 7199.82,
+      "Wireless Mouse": 2489.17,
+      "Mechanical Keyboard": 1979.78,
+      "USB-C Hub": 1899.62
+    },
+    "quantity": {
+      "Laptop Pro 15": 21,
+      "Monitor 27\"": 18,
+      "Wireless Mouse": 83,
+      "Mechanical Keyboard": 22,
+      "USB-C Hub": 38
+    }
+  },
+  "export_timestamp": "2026-04-01T15:21:43.161914",
+  "best_day_of_week": "Thursday"
+}
